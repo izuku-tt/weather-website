@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="top">
+            <h1>Weather</h1>
+            <form id="search-form">
+                <input id="city-input" type="text" placeholder="Search city..." required>
+                <button type="submit">Search</button>
+            </form>
+            <button id="location-button" class="location-button">Use my location</button>
+        </header>
+
+        <p id="message"></p>
+
+        <section class="current-weather">
+            <div>
+                <p id="city-name" class="city-name">Kolkata</p>
+                <p id="date" class="muted">Loading...</p>
+                <div class="temperature-row">
+                    <span id="weather-icon" class="weather-icon">☀️</span>
+                    <span id="temperature" class="temperature">--°C</span>
+                </div>
+                <p id="description" class="description">Loading weather...</p>
+            </div>
+
+            <div class="details">
+                <div class="detail">
+                    <span>Feels like</span>
+                    <strong id="feels-like">--°C</strong>
+                </div>
+                <div class="detail">
+                    <span>Humidity</span>
+                    <strong id="humidity">--%</strong>
+                </div>
+                <div class="detail">
+                    <span>Wind</span>
+                    <strong id="wind">-- km/h</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Hourly forecast</h2>
+            <div id="hourly-forecast" class="hourly-list"></div>
+        </section>
+
+        <section class="section">
+            <h2>5-day forecast</h2>
+            <div id="daily-forecast" class="daily-list"></div>
+        </section>
+
+        <footer>Weather data from Open-Meteo</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
